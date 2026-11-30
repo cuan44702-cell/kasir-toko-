@@ -1,0 +1,6 @@
+Development snapshot status
+- Web JavaScript syntax checked with Node.js.
+- Android source added: paired-device listing, SPP connect, selected-address persistence, direct ESC/POS receipt/test print, disconnect, status, resume reconnection attempt.
+- Clean source package: no user store profile data or transaction data included. App local storage is local to installation.
+- NOT tested: Android Gradle build, installation, Bluetooth connection or printing on physical RPP02N, Android permission/reconnect edge cases.
+- APK must be built through GitHub Actions; this zip is source code, not an APK.
